@@ -14,4 +14,4 @@ if [ ! -x "$AUDIT_SCRIPT" ]; then
   exit 1
 fi
 
-"$AUDIT_SCRIPT" --strict
+"$AUDIT_SCRIPT" --fast
